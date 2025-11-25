@@ -1,0 +1,522 @@
+
+
+/* 
+  :root {
+  --bg: #f3f4f6;
+  --card: #fff;
+  --accent: #2563eb;
+  --muted: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: #111;
+}
+
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 32px 12px;
+}
+
+.container {
+  max-width: 1100px;
+  width: 100%;
+}
+
+.center-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+  width: 100%;
+}
+
+/* Selection Card */
+/* .selection-card {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.selection-card h2 {
+  margin-bottom: 12px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #e6e7eb;
+  background: #fff;
+  cursor: pointer;
+}
+
+.continue-btn {
+  margin-top: 14px;
+  width: 100%;
+  background: var(--accent);
+  color: #fff;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Form */
+/* .form-wrap h1 {
+  text-align: center;
+  margin-bottom: 18px;
+  font-size: 28px;
+}
+
+.fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.field label {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 6px;
+  display: block;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+/* Header Form */
+/* .header-form {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 8px 12px;
+  align-items: center;
+}
+
+.header-form label {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.header-form input,
+.small-select {
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 6px 8px;
+}
+
+.small-select {
+  width: 40px;
+}
+
+/* Table */
+/* .table-card {
+  margin-top: 8px;
+}
+
+.table-header,
+.material-row {
+  display: flex;
+  align-items: center;
+}
+
+.table-header {
+  background: #f8fafc;
+  padding: 8px;
+  border-bottom: 1px solid #e5e7eb;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.table-body {
+  max-height: 360px;
+  overflow: auto;
+}
+
+.material-row {
+  padding: 8px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.cell {
+  padding: 0 8px;
+}
+
+.m-col, .t-col {
+  flex: 0 0 40px;
+  text-align: center;
+}
+
+.code-col {
+  flex: 0 0 160px;
+}
+
+.desc-col {
+  flex: 1 1 auto;
+}
+
+.qty-col, .uom-col {
+  flex: 0 0 80px;
+  text-align: center;
+}
+
+.val-col {
+  flex: 0 0 120px;
+  text-align: right;
+}
+
+.action-col {
+  flex: 0 0 80px;
+  text-align: center;
+}
+
+.material-row input,
+.material-row select {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+}
+
+/* Table Footer Buttons *
+.add-btn {
+  background: #10b981;
+  color: #fff;
+  border: 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  gap:10px;
+}
+
+.save-btn {
+  background: #f97316;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.del-btn {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+} */
+
+/* Links */
+/* .link-back {
+  background: none;
+  border: none;
+  color: var(--muted);
+  cursor: pointer;
+} */
+
+/* Modal */
+/* .modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 280px;
+  text-align: center;
+}   */
+
+
+:root {
+  --bg: #f3f4f6;
+  --card: #fff;
+  --accent: #2563eb;
+  --muted: #6b7280;
+  --success: #10b981;
+  --warning: #f97316;
+  --danger: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: #111;
+}
+
+/* Root container */
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 32px 12px;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* Centered selection page */
+.center-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+}
+
+/* Generic card styling */
+.card {
+  background: var(--card);
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+/* Selection Card */
+.selection-card {
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.selection-card h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: var(--accent);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #e6e7eb;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.option:hover {
+  border-color: var(--accent);
+  background: #f1f5f9;
+}
+
+.continue-btn {
+  margin-top: 20px;
+  width: 100%;
+  background: var(--accent);
+  color: #fff;
+  padding: 12px 0;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.continue-btn:hover {
+  background: #1e40af;
+}
+
+/* Form Header */
+.form-wrap h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 28px;
+  color: var(--accent);
+}
+
+.header-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.header-form label {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.header-form input,
+.header-form select,
+.small-select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Table */
+.table-card {
+  overflow-x: auto;
+  border-radius: 8px;
+  padding: 12px;
+  background: #f8fafc;
+}
+
+.table-header,
+.material-row {
+  display: grid;
+  grid-template-columns: 40px 40px 160px 1fr 80px 80px 120px 100px;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+}
+
+.table-header {
+  font-weight: 600;
+  color: var(--muted);
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.table-body {
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.material-row {
+  background: #fff;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.material-row input,
+.material-row select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Table footer buttons */
+.table-footer {
+  margin-top: 16px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.add-btn {
+  background: var(--success);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.save-btn {
+  background: var(--warning);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.del-btn {
+  background: var(--danger);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Back link */
+.link-back {
+  display: inline-block;
+  margin-top: 16px;
+  background: none;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 24px 32px;
+  border-radius: 12px;
+  text-align: center;
+  min-width: 300px;
+}
+
+.modal-content h3 {
+  margin-bottom: 12px;
+  color: var(--success);
+}
+
+.modal-content button {
+  margin-top: 12px;
+  background: var(--accent);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
